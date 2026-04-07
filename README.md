@@ -33,6 +33,7 @@ Total Sales: 3,22,967
 Total Profit: 15,379
 Total Quantity Sold: 5510
 Average Rating: 7.0
+
 🔹 Visual Insights
 Sales by Product Category
 Compares category-wise sales performance across different segments
@@ -44,6 +45,7 @@ Sales Trend Over Time
 Line chart showing daily sales trends segmented by gender
 Sales by Time of Day
 Highlights peak hours contributing to maximum revenue
+
 🔹 Filters / Slicers
 City-wise filtering (Mandalay, Naypyitaw, Yangon) for dynamic analysis.
 
