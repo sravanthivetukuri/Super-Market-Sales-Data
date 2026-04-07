@@ -62,4 +62,5 @@ Member customers contribute a substantial share of revenue
 Sales patterns fluctuate across dates and customer segments.
 
 🚀 Conclusion
+
 This dashboard helps in understanding customer behavior, identifying sales trends, and making data-driven business decisions. It demonstrates practical Excel skills in data analysis, visualization, and dashboard creation.
